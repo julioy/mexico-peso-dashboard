@@ -1,7 +1,7 @@
 {
-  "last_attempt_utc": "2026-12-03 19:45:07 UTC",
+  "last_attempt_utc": "2026-12-05 01:06:21 UTC",
   "last_attempt_ok": true,
   "failed_series": [],
-  "last_successful_refresh_utc": "2026-12-03 19:45:07 UTC",
+  "last_successful_refresh_utc": "2026-12-05 01:06:21 UTC",
   "refresh_method": "Automated: GitHub Actions"
 }
