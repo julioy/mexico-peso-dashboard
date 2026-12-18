@@ -304,3 +304,42 @@ run_time_utc,series,status,n_obs,latest_date,latest_value,message
 2026-12-17 22:18:34 UTC,DFEDTARL,OK,6576,2026-12-17,4.0,ok
 2026-12-17 22:18:34 UTC,CPIAUCNS,OK,1366,2026-11-01,336.04,ok
 2026-12-17 22:18:34 UTC,GS10,OK,884,2026-11-01,4.97,ok
+2026-12-18 22:14:13 UTC,SF43718,OK,8823,2026-12-18,20.0927,ok
+2026-12-18 22:14:13 UTC,SR28,OK,442,2026-10-01,72.1471,ok
+2026-12-18 22:14:13 UTC,SF61745,OK,6811,2026-12-18,6.25,ok
+2026-12-18 22:14:13 UTC,SP30578,OK,443,2026-11-01,3.88,ok
+2026-12-18 22:14:13 UTC,SE28294,OK,442,2026-10-01,298239.0,ok
+2026-12-18 22:14:13 UTC,SE36600,OK,406,2026-10-01,-4292933.0,ok
+2026-12-18 22:14:13 UTC,SE35403,OK,406,2026-10-01,4591172.0,ok
+2026-12-18 22:14:13 UTC,SE28442,OK,406,2026-10-01,17246202.0,ok
+2026-12-18 22:14:13 UTC,SF30057,OK,239,2026-11-01,9.28,ok
+2026-12-18 22:14:13 UTC,DFEDTAR,FAILED,0,,,"HTTP 403: <HTML><HEAD>
+<TITLE>Access Denied</TITLE>
+</HEAD><BODY>
+<H1>Access Denied</H1>
+ 
+You don't have permission to access ""http&#58;&#47;&#47;fred&#46;stlouisfed&#46;org&#47;graph&#47;fredgraph&#46;csv&#63"
+2026-12-18 22:14:13 UTC,DFEDTARU,FAILED,0,,,"HTTP 403: <HTML><HEAD>
+<TITLE>Access Denied</TITLE>
+</HEAD><BODY>
+<H1>Access Denied</H1>
+ 
+You don't have permission to access ""http&#58;&#47;&#47;fred&#46;stlouisfed&#46;org&#47;graph&#47;fredgraph&#46;csv&#63"
+2026-12-18 22:14:13 UTC,DFEDTARL,FAILED,0,,,"HTTP 403: <HTML><HEAD>
+<TITLE>Access Denied</TITLE>
+</HEAD><BODY>
+<H1>Access Denied</H1>
+ 
+You don't have permission to access ""http&#58;&#47;&#47;fred&#46;stlouisfed&#46;org&#47;graph&#47;fredgraph&#46;csv&#63"
+2026-12-18 22:14:13 UTC,CPIAUCNS,FAILED,0,,,"HTTP 403: <HTML><HEAD>
+<TITLE>Access Denied</TITLE>
+</HEAD><BODY>
+<H1>Access Denied</H1>
+ 
+You don't have permission to access ""http&#58;&#47;&#47;fred&#46;stlouisfed&#46;org&#47;graph&#47;fredgraph&#46;csv&#63"
+2026-12-18 22:14:13 UTC,GS10,FAILED,0,,,"HTTP 403: <HTML><HEAD>
+<TITLE>Access Denied</TITLE>
+</HEAD><BODY>
+<H1>Access Denied</H1>
+ 
+You don't have permission to access ""http&#58;&#47;&#47;fred&#46;stlouisfed&#46;org&#47;graph&#47;fredgraph&#46;csv&#63"
